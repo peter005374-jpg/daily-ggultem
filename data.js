@@ -27,6 +27,18 @@ window.GGULTEM_DATA = {
   },
   products: [
     {
+      no: 6,
+      name: "스토리빙 동전먹는 고양이 저금통 (스트로베리)",
+      price: "7,480원",
+      priceNote: "스트로베리 옵션 · 로켓배송 · 평점 4.7",
+      link: "https://link.coupang.com/a/jBrRQeN7Ho",
+      shortsUrl: "https://youtube.com/shorts/vCXGED_Dii8",
+      image: "assets/ggultem-6.jpg",
+      imageAlt: "스토리빙 동전먹는 고양이 저금통 스트로베리 상품 이미지",
+      date: "2026-12-19",
+      keywords: ["고양이", "저금통", "동전", "동전먹는", "고양이저금통", "스트로베리", "스토리빙", "장난감", "선물", "자취"],
+    },
+    {
       no: 5,
       name: "Vtech 벽 수리 월패치 + 충진제 퍼티필러 세트",
       price: "9,980원",
