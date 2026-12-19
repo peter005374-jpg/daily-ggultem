@@ -1,0 +1,90 @@
+/*
+ * 데일리 꿀템 모음 페이지 데이터
+ * 새 호수를 추가할 때는 products 배열 맨 위에 항목을 하나 추가하면 됩니다.
+ * (페이지가 자동으로 번호 내림차순 정렬하므로 순서가 바뀌어도 최신 호가 맨 위에 옵니다.)
+ *
+ * 필드 설명
+ *   no        호수 (숫자) — 카드 뱃지 "5호", 검색 "5"에 사용
+ *   name      상품명
+ *   price     대표 가격 문구
+ *   priceNote 가격 보조 문구 (정가·옵션 등, 없으면 "")
+ *   link      쿠팡 파트너스 링크 (유튜브용 dailyzipshorts 기준)
+ *   shortsUrl 유튜브 쇼츠 영상 주소
+ *   image     assets/ 안의 대표 이미지 (640x640)
+ *   imageAlt  이미지 대체 텍스트
+ *   date      업로드 날짜 YYYY-MM-DD
+ *   keywords  검색용 키워드 배열
+ */
+window.GGULTEM_DATA = {
+  site: {
+    title: "데일리 꿀템",
+    subtitle: "모음",
+    channelHandle: "@daily_ggultem_note",
+    channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
+    disclosure:
+      "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    updated: "2026-12-19",
+  },
+  products: [
+    {
+      no: 5,
+      name: "Vtech 벽 수리 월패치 + 충진제 퍼티필러 세트",
+      price: "9,980원",
+      priceNote: "1세트 기준 · 2세트 19,960원",
+      link: "https://link.coupang.com/a/jzCeTiaSke",
+      shortsUrl: "https://youtube.com/shorts/oaOwewRou_Q",
+      image: "assets/ggultem-5.jpg",
+      imageAlt: "Vtech 벽 수리 월패치와 퍼티필러 세트 상품 이미지",
+      date: "2026-12-18",
+      keywords: ["벽", "구멍", "월패치", "퍼티", "퍼티필러", "벽수리", "셀프보수", "자취", "메꾸기", "패치"],
+    },
+    {
+      no: 4,
+      name: "레토 크리스마스 스노우볼 무드등",
+      price: "약 12,870원",
+      priceNote: "그린 옵션 · 로켓배송",
+      link: "https://link.coupang.com/a/jykLKW7dTM",
+      shortsUrl: "https://youtube.com/shorts/FisJs0yIPg0",
+      image: "assets/ggultem-4.jpg",
+      imageAlt: "레토 크리스마스 스노우볼 무드등 그린 상품 이미지",
+      date: "2026-12-17",
+      keywords: ["스노우볼", "무드등", "크리스마스", "레토", "눈", "선물", "트리", "인테리어"],
+    },
+    {
+      no: 3,
+      name: "해피달링 720도 세면대 각도조절 워터탭 + 수전 교체 필터",
+      price: "14,500원",
+      priceNote: "정가 19,900원",
+      link: "https://link.coupang.com/a/jwmlvO6TVA",
+      shortsUrl: "https://youtube.com/shorts/PTJPjaHnf7I",
+      image: "assets/ggultem-3.jpg",
+      imageAlt: "해피달링 720도 회전 워터탭과 교체 필터 상품 이미지",
+      date: "2026-12-16",
+      keywords: ["워터탭", "수도꼭지", "세면대", "각도조절", "필터", "수전", "해피달링", "물"],
+    },
+    {
+      no: 2,
+      name: "TROSA 컵워머 머그워머 세트 3단 온도조절 + 머그컵",
+      price: "26,900원",
+      priceNote: "정가 48,000원 · 43% 할인",
+      link: "https://link.coupang.com/a/ju8YdfG6xy",
+      shortsUrl: "https://youtube.com/shorts/z5G7PqPNv1g",
+      image: "assets/ggultem-2.jpg",
+      imageAlt: "TROSA 컵워머 머그워머 세트와 머그컵 상품 이미지",
+      date: "2026-12-15",
+      keywords: ["컵워머", "머그워머", "머그컵", "온도조절", "트로사", "TROSA", "커피", "차", "선물"],
+    },
+    {
+      no: 1,
+      name: "한경희 물멍 무드등 초음파 가습기",
+      price: "29,890원",
+      priceNote: "",
+      link: "https://link.coupang.com/a/jrGRS1OFH2",
+      shortsUrl: "https://youtube.com/shorts/zZM0I3yQEK4",
+      image: "assets/ggultem-1.jpg",
+      imageAlt: "한경희 물멍 무드등 초음파 가습기 상품 이미지",
+      date: "2026-12-14",
+      keywords: ["가습기", "무드등", "물멍", "초음파", "한경희", "가습", "겨울", "건조"],
+    },
+  ],
+};
