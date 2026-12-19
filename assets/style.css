@@ -216,7 +216,7 @@ button { font: inherit; }
 .chips {
   margin-top: 12px;
   display: flex;
-  gap: 8px;
+  gap: 6px;
   overflow-x: auto;
   padding: 2px 2px 4px;
   scrollbar-width: none;
@@ -228,7 +228,7 @@ button { font: inherit; }
 .chip {
   flex: none;
   height: 36px;
-  padding: 0 14px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1.5px solid var(--line);
   background: var(--card);
