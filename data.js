@@ -28,15 +28,15 @@ window.GGULTEM_DATA = {
   products: [
     {
       no: 6,
-      name: "스토리빙 동전먹는 고양이 저금통 (스트로베리)",
-      price: "7,480원",
-      priceNote: "스트로베리 옵션 · 로켓배송 · 평점 4.7",
-      link: "https://link.coupang.com/a/jBrRQeN7Ho",
-      shortsUrl: "https://youtube.com/shorts/vCXGED_Dii8",
+      name: "스토리빙 동전먹는 고양이 저금통 (굿럭)",
+      price: "7,870원",
+      priceNote: "굿럭 옵션 · 무료배송 · 리뷰 470+",
+      link: "https://link.coupang.com/a/jBvOBDST80",
+      shortsUrl: "https://youtube.com/shorts/8yW1C1jTaJA",
       image: "assets/ggultem-6.jpg",
-      imageAlt: "스토리빙 동전먹는 고양이 저금통 스트로베리 상품 이미지",
+      imageAlt: "스토리빙 동전먹는 고양이 저금통 굿럭 상품 이미지",
       date: "2026-12-19",
-      keywords: ["고양이", "저금통", "동전", "동전먹는", "고양이저금통", "스트로베리", "스토리빙", "장난감", "선물", "자취"],
+      keywords: ["고양이", "저금통", "동전", "동전먹는", "고양이저금통", "굿럭", "스토리빙", "장난감", "선물", "자취"],
     },
     {
       no: 5,
