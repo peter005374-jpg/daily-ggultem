@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-19",
+    updated: "2026-12-20",
   },
   products: [
+    {
+      no: 7,
+      name: "앵그리마마 전자레인지 청소 스팀 클리너 (랜덤 발송, 4개)",
+      price: "6,160원",
+      priceNote: "4개 · 개당 1,540원 · 로켓배송 · 리뷰 816+",
+      link: "https://link.coupang.com/a/jCY1qo8qce",
+      shortsUrl: "https://youtube.com/shorts/o6RGMDNOkdY",
+      image: "assets/ggultem-7.jpg",
+      imageAlt: "앵그리마마 전자레인지 청소 스팀 클리너 4개 상품 이미지",
+      date: "2026-12-20",
+      keywords: ["전자레인지", "청소", "스팀", "앵그리마마", "스팀클리너", "화난엄마", "주방", "자취", "살림", "찌든때"],
+    },
     {
       no: 6,
       name: "스토리빙 동전먹는 고양이 저금통 (굿럭)",
