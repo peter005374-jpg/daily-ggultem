@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-20",
+    updated: "2026-12-21",
   },
   products: [
+    {
+      no: 8,
+      name: "1+1 강아지 녹음벨 버튼 (민트+퍼플, 2개)",
+      price: "11,900원",
+      priceNote: "2개 세트 · 개당 5,950원 · 무료배송 · 리뷰 344+",
+      link: "https://link.coupang.com/a/jEJTjwS2Jo",
+      shortsUrl: "https://youtube.com/shorts/uSlgvpHOPYQ",
+      image: "assets/ggultem-8.jpg",
+      imageAlt: "1+1 강아지 녹음벨 버튼 민트와 퍼플 2개 상품 이미지",
+      date: "2026-12-21",
+      keywords: ["강아지", "녹음벨", "말하는강아지", "강아지버튼", "반려견", "강아지훈련", "고양이훈련", "반려동물", "자취", "꿀템"],
+    },
     {
       no: 7,
       name: "앵그리마마 전자레인지 청소 스팀 클리너 (랜덤 발송, 4개)",
