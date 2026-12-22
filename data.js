@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-21",
+    updated: "2026-12-22",
   },
   products: [
+    {
+      no: 9,
+      name: "애니클리어 미니 조약돌 손난로 보조배터리 (티타늄, iGPB-HOT3)",
+      price: "12,610원",
+      priceNote: "티타늄 옵션 · 로켓배송 · 평점 4.5 · 리뷰 7,100+",
+      link: "https://link.coupang.com/a/jGp3ZxnRbU",
+      shortsUrl: "https://youtube.com/shorts/TziOgs8lHgw",
+      image: "assets/ggultem-9.jpg",
+      imageAlt: "애니클리어 미니 조약돌 손난로 보조배터리 티타늄 상품 이미지",
+      date: "2026-12-22",
+      keywords: ["손난로", "조약돌", "조약돌손난로", "보조배터리", "미니손난로", "애니클리어", "iGPB-HOT3", "겸용", "겨울", "꿀템"],
+    },
     {
       no: 8,
       name: "1+1 강아지 녹음벨 버튼 (민트+퍼플, 2개)",
