@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
   },
   products: [
+    {
+      no: 10,
+      name: "필모어 휴대용 핸드 미싱기 미니 재봉틀 + 반짇고리 세트 (펄화이트)",
+      price: "9,800원",
+      priceNote: "정가 12,800원 · 로켓배송 · 평점 4.0 · 리뷰 1,700+",
+      link: "https://link.coupang.com/a/jH4NVVpP52",
+      shortsUrl: "https://youtube.com/shorts/Ok8gFjf7q_Q",
+      image: "assets/ggultem-10.jpg",
+      imageAlt: "필모어 휴대용 핸드 미싱기 미니 재봉틀과 반짇고리 세트 상품 이미지",
+      date: "2026-12-23",
+      keywords: ["핸드미싱기", "미니미싱기", "미니재봉틀", "재봉틀", "필모어", "수선", "밑단수선", "반짇고리", "DIY", "꿀템"],
+    },
     {
       no: 9,
       name: "애니클리어 미니 조약돌 손난로 보조배터리 (티타늄, iGPB-HOT3)",
