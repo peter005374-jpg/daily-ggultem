@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-23",
+    updated: "2026-12-24",
   },
   products: [
+    {
+      no: 11,
+      name: "MountainWter 스마트폰 LED 내시경 귀이개 (흰색, 1개)",
+      price: "11,600원",
+      priceNote: "로켓배송 · 평점 4.5 · 리뷰 5,000+",
+      link: "https://link.coupang.com/a/jJKWmwpeZU",
+      shortsUrl: "https://youtube.com/shorts/vk30hePqopI",
+      image: "assets/ggultem-11.jpg",
+      imageAlt: "MountainWter 스마트폰 LED 내시경 귀이개와 스마트폰 실시간 화면 상품 이미지",
+      date: "2026-12-24",
+      keywords: ["귀이개", "내시경귀이개", "카메라귀이개", "스마트귀이개", "귀청소", "MountainWter", "마운틴워터", "셀프케어", "꿀템"],
+    },
     {
       no: 10,
       name: "필모어 휴대용 핸드 미싱기 미니 재봉틀 + 반짇고리 세트 (펄화이트)",
