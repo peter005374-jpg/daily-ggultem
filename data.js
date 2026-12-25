@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-24",
+    updated: "2026-12-25",
   },
   products: [
+    {
+      no: 12,
+      name: "까사마루 다용도 압축 선반 (라이트그레이)",
+      price: "4,420원",
+      priceNote: "정가 4,710원 · 로켓배송 · 리뷰 467+",
+      link: "https://link.coupang.com/a/jLpi22M4rs",
+      shortsUrl: "https://youtube.com/shorts/OKbqCy6-LYg",
+      image: "assets/ggultem-12.jpg",
+      imageAlt: "까사마루 다용도 압축 선반을 창틀에 설치한 상품 이미지",
+      date: "2026-12-25",
+      keywords: ["압축봉선반", "압축선반", "무타공선반", "수납선반", "선반", "옷장정리", "베란다정리", "창틀선반", "까사마루", "인테리어", "수납", "꿀템"],
+    },
     {
       no: 11,
       name: "MountainWter 스마트폰 LED 내시경 귀이개 (흰색, 1개)",
