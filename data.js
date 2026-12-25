@@ -32,7 +32,7 @@ window.GGULTEM_DATA = {
       price: "4,420원",
       priceNote: "정가 4,710원 · 로켓배송 · 리뷰 467+",
       link: "https://link.coupang.com/a/jLpi22M4rs",
-      shortsUrl: "https://youtube.com/shorts/4xFLhiGZazE",
+      shortsUrl: "https://youtube.com/shorts/lz1QaKdzkOU",
       image: "assets/ggultem-12.jpg",
       imageAlt: "까사마루 다용도 압축 선반을 창틀에 설치한 상품 이미지",
       date: "2026-12-25",
