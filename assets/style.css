@@ -484,6 +484,113 @@ button { font: inherit; }
 
 .empty-btn:active { background: #2a2f3a; }
 
+/* ── 직접 만든 전자책·서식 (크몽) ───────── */
+.ebooks {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, #fff5ef 0%, #ffe8dc 100%);
+  border: 1px solid rgba(217, 58, 12, .16);
+}
+
+.ebooks-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin-bottom: 10px;
+}
+
+.ebooks-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ebooks-kmong {
+  display: inline-block;
+  margin-left: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  vertical-align: 2px;
+}
+
+.ebooks-sub {
+  margin: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #8a5a45;
+}
+
+.ebooks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ebook-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 11px 12px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid rgba(20, 22, 27, .06);
+  box-shadow: 0 1px 2px rgba(16, 18, 22, .04), 0 8px 18px -14px rgba(16, 18, 22, .22);
+  text-decoration: none;
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .1s, box-shadow .15s;
+}
+
+.ebook-card:active { transform: scale(.98); }
+
+.ebook-name {
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.ebook-meta {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.ebook-foot {
+  margin-top: auto;
+  padding-top: 7px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ebook-price {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ebook-go {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
 /* ── 푸터 ─────────────────────────────── */
 .footer {
   margin-top: 26px;
@@ -561,6 +668,15 @@ button { font: inherit; }
   .cta:hover { filter: brightness(1.06); }
   .cta:hover .arrow { transform: translateX(3px); }
   .shorts-link:hover { color: var(--ink); }
+
+  .ebooks { margin-top: 20px; padding: 16px; }
+  .ebooks-title { font-size: 17px; }
+  .ebooks-sub { font-size: 12.5px; }
+  .ebooks-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .ebook-card { padding: 13px 14px; }
+  .ebook-card:hover { box-shadow: 0 6px 16px -8px rgba(16, 18, 22, .28); }
+  .ebook-name { font-size: 14.5px; }
+  .ebook-price { font-size: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
