@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-25",
+    updated: "2026-12-26",
   },
   products: [
+    {
+      no: 13,
+      name: "인앳홈 배수구 청소 클리너 후크 (오렌지, 6개)",
+      price: "3,900원",
+      priceNote: "개당 650원 · 로켓배송 · 평점 4.5 · 리뷰 6,100+",
+      link: "https://link.coupang.com/a/jMWwzKJGmq",
+      shortsUrl: "https://youtube.com/shorts/fF8Mv0Q4Ib8",
+      image: "assets/ggultem-13.jpg",
+      imageAlt: "인앳홈 배수구 청소 클리너 후크 오렌지 6개 상품 이미지",
+      date: "2026-12-26",
+      keywords: ["배수구청소", "배수구후크", "배수구클리너", "화장실대첩", "하수구뚫기", "머리카락제거", "인앳홈", "욕실청소", "살림템", "꿀템"],
+    },
     {
       no: 12,
       name: "까사마루 다용도 압축 선반 (라이트그레이)",
