@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-26",
+    updated: "2026-12-27",
   },
   products: [
+    {
+      no: 14,
+      name: "루아즈 캠핑 화로대 불멍 야외바베큐 숯불 스텐화로 그릴 (1세트)",
+      price: "9,430원",
+      priceNote: "정가 14,500원 · 로켓배송 · 평점 4.5 · 리뷰 800+",
+      link: "https://link.coupang.com/a/jOICH3pDJ6",
+      shortsUrl: "https://youtube.com/shorts/J22u962qk4M",
+      image: "assets/ggultem-14.jpg",
+      imageAlt: "루아즈 캠핑 화로대에 고기를 굽는 상품 이미지",
+      date: "2026-12-27",
+      keywords: ["화로대", "캠핑화로대", "불멍", "접이식화로대", "숯불그릴", "바베큐그릴", "캠핑용품", "루아즈", "숯장작", "꿀템"],
+    },
     {
       no: 13,
       name: "인앳홈 배수구 청소 클리너 후크 (오렌지, 6개)",
