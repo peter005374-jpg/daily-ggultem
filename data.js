@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-27",
+    updated: "2026-12-28",
   },
   products: [
+    {
+      no: 15,
+      name: "스마트폰 현미경 핸드폰 확대경 60배율 돋보기 화이트 (1개)",
+      price: "6,050원",
+      priceNote: "역대 최저가 · 로켓배송 · 평점 4.0 · 리뷰 197+",
+      link: "https://link.coupang.com/a/jQnuqti9Bs",
+      shortsUrl: "https://youtube.com/shorts/zKpAyoDaivw",
+      image: "assets/ggultem-15.jpg",
+      imageAlt: "스마트폰 카메라에 끼운 60배율 스마트폰 현미경(화이트) 상품 이미지",
+      date: "2026-12-28",
+      keywords: ["스마트폰현미경", "현미경", "미니현미경", "돋보기", "확대경", "클립형현미경", "핸드폰현미경", "60배율", "꿀템"],
+    },
     {
       no: 14,
       name: "루아즈 캠핑 화로대 불멍 야외바베큐 숯불 스텐화로 그릴 (1세트)",
