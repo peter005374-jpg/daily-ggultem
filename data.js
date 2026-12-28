@@ -27,6 +27,18 @@ window.GGULTEM_DATA = {
   },
   products: [
     {
+      no: 16,
+      name: "원스탑 제로갭 슬림 납작 컬러 개별스위치 멀티탭 3구 16A + 안전커버 세트 (50cm · 파스텔민트 · 1세트)",
+      price: "9,730원",
+      priceNote: "로켓배송 · 리뷰 7,810+",
+      link: "https://link.coupang.com/a/jQp34Kd9NY",
+      shortsUrl: "",
+      image: "assets/ggultem-16.jpg",
+      imageAlt: "파스텔민트 3구 개별스위치 멀티탭과 안전커버 세트 상품 이미지",
+      date: "2026-12-28",
+      keywords: ["멀티탭", "납작멀티탭", "슬림멀티탭", "개별스위치", "3구멀티탭", "안전커버", "원스탑", "제로갭", "콘센트", "전기", "자취", "꿀템"],
+    },
+    {
       no: 15,
       name: "스마트폰 현미경 핸드폰 확대경 60배율 돋보기 화이트 (1개)",
       price: "6,050원",
