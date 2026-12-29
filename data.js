@@ -27,6 +27,18 @@ window.GGULTEM_DATA = {
   },
   products: [
     {
+      no: 18,
+      name: "히즈엔 무선 충전식 동작 감지 센서등 자동인식 led 붙이는 조명, 웜옐로우 (1개)",
+      price: "8,790원",
+      priceNote: "로켓배송 · 평점 4.5 · 리뷰 8,241+",
+      link: "https://link.coupang.com/a/jR2meFVmyi",
+      shortsUrl: "https://youtube.com/shorts/Cu0KFxmAqbw",
+      image: "assets/ggultem-18.jpg",
+      imageAlt: "벽에 부착해 따뜻한 웜옐로우 빛을 내는 히즈엔 무선 LED 센서등 상품 이미지",
+      date: "2026-12-29",
+      keywords: ["센서등", "무선센서등", "LED센서등", "동작감지", "현관등", "붙이는조명", "충전식", "웜옐로우", "히즈엔", "자취템", "꿀템"],
+    },
+    {
       no: 17,
       name: "큐센 LED USB 유선마우스, GP-M500 LED, 블랙 (1개)",
       price: "5,730원",
