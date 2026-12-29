@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-28",
+    updated: "2026-12-29",
   },
   products: [
+    {
+      no: 17,
+      name: "큐센 LED USB 유선마우스, GP-M500 LED, 블랙 (1개)",
+      price: "5,730원",
+      priceNote: "로켓배송 · 평점 4.5 · 리뷰 2,444+",
+      link: "https://link.coupang.com/a/jRWm4GFhW8",
+      shortsUrl: "",
+      image: "assets/ggultem-17.jpg",
+      imageAlt: "큐센 GP-M500 LED 블랙 유선 게이밍 마우스 상품 이미지",
+      date: "2026-12-29",
+      keywords: ["마우스", "유선마우스", "게이밍마우스", "GP-M500", "큐센", "마우스대첩", "쿠파스현실마우스", "2400dpi", "LED", "꿀템"],
+    },
     {
       no: 16,
       name: "원스탑 제로갭 슬림 납작 컬러 개별스위치 멀티탭 3구 16A + 안전커버 세트 (50cm · 파스텔민트 · 1세트)",
