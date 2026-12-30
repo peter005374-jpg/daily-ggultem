@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   products: [
+    {
+      no: 19,
+      name: "톤28 S21 참숯 탈모 증상 완화 기능성 샴푸바, 100g, 1개",
+      price: "8,130원",
+      priceNote: "로켓배송 · 평점 5.0 · 리뷰 8,873+",
+      link: "https://link.coupang.com/a/jTn1sYCwGO",
+      shortsUrl: "",
+      image: "assets/ggultem-19.jpg",
+      imageAlt: "톤28 S21 참숯 탈모 증상 완화 기능성 샴푸바 검은색 고체 비누 상품 이미지",
+      date: "2026-12-30",
+      keywords: ["샴푸바", "탈모샴푸", "참숯샴푸바", "톤28", "S21", "검은콩", "탈모대첩", "쿠파스스트레스탈모엔", "고체샴푸", "꿀템"],
+    },
     {
       no: 18,
       name: "히즈엔 무선 충전식 동작 감지 센서등 자동인식 led 붙이는 조명, 웜옐로우 (1개)",
