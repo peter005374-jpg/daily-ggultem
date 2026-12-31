@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-30",
+    updated: "2026-12-31",
   },
   products: [
+    {
+      no: 20,
+      name: "하이핏 넥가드 시원한 목 스트레칭 경추 스트레처, 1개",
+      price: "5,720원",
+      priceNote: "정가 6,300원 9% 할인 · 로켓배송 · 평점 4.5 · 리뷰 167+",
+      link: "https://link.coupang.com/a/jVmqQtaUAm",
+      shortsUrl: "",
+      image: "assets/ggultem-20.jpg",
+      imageAlt: "목 아래에 받쳐 누우면 경추가 스트레칭되는 하이핏 V자 경추 스트레처 상품 이미지",
+      date: "2026-12-31",
+      keywords: ["넥스트레처", "경추스트레처", "목스트레칭", "거북목", "거북목교정", "하이핏", "넥가드", "거북목대첩", "쿠파스스트레스거북목엔", "꿀템"],
+    },
     {
       no: 19,
       name: "톤28 S21 참숯 탈모 증상 완화 기능성 샴푸바, 100g, 1개",
