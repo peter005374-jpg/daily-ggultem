@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2026-12-31",
+    updated: "2027-01-01",
   },
   products: [
+    {
+      no: 21,
+      name: "픽스몰 푹신푹신 마우스 손목 받침대, 민트그린, 1개",
+      price: "5,490원",
+      priceNote: "정가 8,300원 33% 할인 · 로켓배송 · 리뷰 567+",
+      link: "https://link.coupang.com/a/jW1nbr42Uu",
+      shortsUrl: "https://youtube.com/shorts/nR9-fcPYu1E",
+      image: "assets/ggultem-21.jpg",
+      imageAlt: "민트그린 마우스패드 위에 솟아오른 푹신한 손목 쿠션 — 픽스몰 푹신푹신 마우스 손목 받침대 상품 이미지",
+      date: "2027-01-01",
+      keywords: ["손목받침대", "마우스손목받침대", "마우스패드", "손목쿠션", "팜레스트", "손목대첩", "쿠파스스트레스손목엔", "픽스몰", "자취템", "꿀템"],
+    },
     {
       no: 20,
       name: "하이핏 넥가드 시원한 목 스트레칭 경추 스트레처, 1개",
