@@ -23,9 +23,21 @@ window.GGULTEM_DATA = {
     channelUrl: "https://www.youtube.com/channel/UC-Su8xIG0Yf6JvMJA85Mt0w",
     disclosure:
       "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    updated: "2027-01-01",
+    updated: "2027-01-02",
   },
   products: [
+    {
+      no: 22,
+      name: "맨큐 무선 온열 안대 진동 눈마사지기, 다크 그레이, GN1 Pro",
+      price: "27,800원",
+      priceNote: "정가 32,800원 15% 할인 · 로켓배송 · 평점 5.0 · 리뷰 793+",
+      link: "https://link.coupang.com/a/jYGpcpKjNA",
+      shortsUrl: "https://youtube.com/shorts/jYQm2oz2Ouw",
+      image: "assets/ggultem-22.jpg",
+      imageAlt: "회색 골지 원단 온열 안대와 C타입 충전 케이블 — 맨큐 무선 온열 안대 진동 눈마사지기 상품 이미지",
+      date: "2027-01-02",
+      keywords: ["눈마사지기", "온열안대", "안대마사지기", "수면안대", "눈찜질", "눈대첩", "쿠파스스트레스눈엔", "맨큐", "자취템", "꿀템"],
+    },
     {
       no: 21,
       name: "픽스몰 푹신푹신 마우스 손목 받침대, 민트그린, 1개",
